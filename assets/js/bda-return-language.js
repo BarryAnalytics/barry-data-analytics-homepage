@@ -1,0 +1,1 @@
+(()=>{'use strict';const lang=new URLSearchParams(location.search).get('lang');if(['de','en','fr'].includes(lang)){const button=document.querySelector('.lang-btn[data-lang="'+lang+'"]');if(button)button.click();}})();

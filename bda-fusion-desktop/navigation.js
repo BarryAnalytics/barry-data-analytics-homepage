@@ -1,0 +1,1 @@
+(()=>{'use strict';const p=document.getElementById('product-language');if(p)p.addEventListener('change',()=>{const v=p.value;if(['de','en','fr'].includes(v))location.assign('/bda-fusion-desktop/'+(v==='de'?'':v+'/')+location.hash);});})();
