@@ -1,16 +1,16 @@
 /* Restore readable mobile content inside the chapter frame. */
 @media(max-width:650px){
- #app.demo-app{--top:102px!important;--player:98px!important;top:66px!important;width:100%!important;min-width:0!important;grid-template-rows:102px minmax(0,1fr) 98px!important}
+ #app.demo-app{--top:102px!important;--player:98px!important;top:66px!important;width:100%!important;min-width:0!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:102px minmax(0,1fr) 98px!important}
  #app .shell{grid-template-columns:minmax(0,1fr)!important;min-width:0!important;width:100%!important}
  #app .sidebar,#app .studio,#app .resize{display:none!important}
  #app .main{grid-column:1/-1!important;padding:12px 10px 24px!important;min-width:0!important;overflow:auto!important}
  #app #bdaVisibleViewport{zoom:1!important;width:100%!important;min-width:0!important}
- #app .topbar{height:102px!important;flex-wrap:wrap!important;gap:6px!important;padding:8px!important;overflow:visible!important}
+ #app .topbar{min-width:0!important;width:100%!important;height:102px!important;flex-wrap:wrap!important;gap:6px!important;padding:8px!important;overflow:visible!important}
  #app .brand{min-width:0!important;max-width:none!important;width:100%!important}
  #app .brand strong{font-size:16px!important}
  #app .actions{width:100%!important;overflow-x:auto!important;min-height:40px!important}
  #app .actions button,#app .actions .btn{font-size:12px!important;padding:9px!important;min-height:36px}
- #app .player{flex-wrap:wrap!important;gap:6px!important;padding:8px!important;align-content:center}
+ #app .player{min-width:0!important;overflow-x:auto!important;flex-wrap:wrap!important;gap:6px!important;padding:8px!important;align-content:center}
  #app .player .btn{font-size:12px!important;min-height:36px;padding:8px!important}
  #app .player select{font-size:12px!important;max-width:140px}
  #app .player .time{font-size:12px!important}
