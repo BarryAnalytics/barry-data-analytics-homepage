@@ -1,0 +1,1 @@
+(()=>{const stage=document.querySelector('#storyStage');const originalChoose=choose;choose=function(i){originalChoose(i);requestAnimationFrame(()=>{const y=stage.getBoundingClientRect().top+scrollY-document.querySelector('header').getBoundingClientRect().height-12;scrollTo({top:Math.max(0,y),behavior:'smooth'})})};})();

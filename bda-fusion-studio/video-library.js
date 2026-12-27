@@ -1,0 +1,9 @@
+(()=>{'use strict';fetch('https://bda-fusion-product-demo.barrydataanalytics.chatgpt.site/api/videos').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
+if(!data.videos?.length)return;const section=document.createElement('section');section.className='video-library';const h=document.createElement('h2');h.textContent='Video library';section.append(h);
+const player=document.createElement('video');player.controls=true;player.playsInline=true;player.preload='none';player.style.cssText='width:100%;max-height:75vh;border-radius:12px;background:#000';section.append(player);const title=document.createElement('h3'),desc=document.createElement('p');section.append(title,desc);
+function select(m,play){player.src='https://bda-fusion-product-demo.barrydataanalytics.chatgpt.site/media/'+m.id+'/file';if(m.hasCover)player.poster='https://bda-fusion-product-demo.barrydataanalytics.chatgpt.site/media/'+m.id+'/cover';else player.removeAttribute('poster');title.textContent=m.title;desc.textContent=m.description;if(play)player.play().catch(()=>{});}
+for(const m of data.videos){const b=document.createElement('button');b.textContent=m.title+' · '+m.language.toUpperCase();b.style.margin='6px';b.onclick=()=>{select(m,true);section.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});};section.append(b);}
+const main=data.videos.find(m=>m.id===data.featured)||data.videos[0];select(main,false);document.querySelector('.links').before(section);
+player.addEventListener('ended',()=>{player.load();});
+if(!window.BDA_CURRENT_TUTORIAL&&data.featured&&data.videos.some(m=>m.id===data.featured)){window.BDAPlayback?.setMainPlayer(()=>{select(main,true);section.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});}
+}).catch(()=>{/* Existing interactive presentation remains available. */});})();
