@@ -1,7 +1,7 @@
 /* Restore readable mobile content inside the chapter frame. */
 @media(max-width:650px){
- #app.demo-app{--top:102px!important;--player:98px!important}
- #app .shell{grid-template-columns:minmax(0,1fr)!important}
+ #app.demo-app{--top:102px!important;--player:98px!important;top:66px!important;width:100%!important;min-width:0!important;grid-template-rows:102px minmax(0,1fr) 98px!important}
+ #app .shell{grid-template-columns:minmax(0,1fr)!important;min-width:0!important;width:100%!important}
  #app .sidebar,#app .studio,#app .resize{display:none!important}
  #app .main{grid-column:1/-1!important;padding:12px 10px 24px!important;min-width:0!important;overflow:auto!important}
  #app #bdaVisibleViewport{zoom:1!important;width:100%!important;min-width:0!important}
