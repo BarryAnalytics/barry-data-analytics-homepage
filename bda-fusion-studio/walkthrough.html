@@ -452,7 +452,7 @@ body.bda-focus-view .demo-app .main .current-panel:not(#executivePanel){margin:7
 @media(max-width:1180px){#executiveChart{grid-template-columns:1fr}#executivePanel .current-row input[type="range"]{max-width:110px!important}}
 @media(max-width:850px){#executivePanel .executive-tabs{overflow-x:auto!important}#executiveChart .executive-preview-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<link rel="stylesheet" href="mobile-walkthrough.css?v=20261227mobile"></head>
+</head>
 <body>
 <div class="demo-app" id="app">
   <header class="topbar" id="topbar">
@@ -2695,5 +2695,5 @@ b.prepend(svg,label);
 })();
 </script>
 
-<script>addEventListener('message',e=>{if(e.source!==parent||e.data?.type!=='experience-scene')return;const index=Number(e.data.index);if(!Number.isInteger(index)||index<0||index>=sceneDur.length)return;const t=sceneDur.slice(0,index).reduce((a,b)=>a+b,0);bdaDemoSeek(t+.1,false);parent.postMessage({type:'experience-ready',index,total},'*');});</script><script src="translations.js"></script><script src="localization.js"></script><script>if(parent!==window){const priorFinish=finish;finish=function(){priorFinish();parent.postMessage({type:'experience-finished'},location.origin);};parent.postMessage({type:'experience-loaded'},location.origin);}</script></body></html>
+<script>addEventListener('message',e=>{if(e.source!==parent||e.data?.type!=='experience-scene')return;const index=Number(e.data.index);if(!Number.isInteger(index)||index<0||index>=sceneDur.length)return;const t=sceneDur.slice(0,index).reduce((a,b)=>a+b,0);bdaDemoSeek(t+.1,false);parent.postMessage({type:'experience-ready',index,total},'*');});</script><script src="translations.js"></script><script src="localization.js"></script><script>if(parent!==window){const priorFinish=finish;finish=function(){priorFinish();parent.postMessage({type:'experience-finished'},location.origin);};parent.postMessage({type:'experience-loaded'},location.origin);}</script><link rel="stylesheet" href="mobile-walkthrough.css?v=20261227mobile"></body></html>
 
