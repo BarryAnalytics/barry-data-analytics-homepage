@@ -1,0 +1,35 @@
+/* Restore readable mobile content inside the chapter frame. */
+@media(max-width:650px){
+ #app.demo-app{--top:102px!important;--player:98px!important}
+ #app .shell{grid-template-columns:minmax(0,1fr)!important}
+ #app .sidebar,#app .studio,#app .resize{display:none!important}
+ #app .main{grid-column:1/-1!important;padding:12px 10px 24px!important;min-width:0!important;overflow:auto!important}
+ #app #bdaVisibleViewport{zoom:1!important;width:100%!important;min-width:0!important}
+ #app .topbar{height:102px!important;flex-wrap:wrap!important;gap:6px!important;padding:8px!important;overflow:visible!important}
+ #app .brand{min-width:0!important;max-width:none!important;width:100%!important}
+ #app .brand strong{font-size:16px!important}
+ #app .actions{width:100%!important;overflow-x:auto!important;min-height:40px!important}
+ #app .actions button,#app .actions .btn{font-size:12px!important;padding:9px!important;min-height:36px}
+ #app .player{flex-wrap:wrap!important;gap:6px!important;padding:8px!important;align-content:center}
+ #app .player .btn{font-size:12px!important;min-height:36px;padding:8px!important}
+ #app .player select{font-size:12px!important;max-width:140px}
+ #app .player .time{font-size:12px!important}
+ #app #bdaVisibleViewport .kpis{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ #app #bdaVisibleViewport .kpi{padding:12px 10px!important;min-width:0}
+ #app #bdaVisibleViewport .kpi .label{font-size:11px!important}
+ #app #bdaVisibleViewport .kpi .value{font-size:23px!important}
+ #app #bdaVisibleViewport .kpi .delta{font-size:11px!important}
+ #app #bdaVisibleViewport .grid{grid-template-columns:minmax(0,1fr)!important}
+ #app #bdaVisibleViewport .grid>.card{grid-column:1/-1!important}
+ #app #bdaVisibleViewport .card-title{font-size:15px!important}
+ #app #bdaVisibleViewport .card-sub{font-size:12px!important}
+ #app #bdaVisibleViewport #demoLocation .location-body{grid-template-columns:minmax(0,1fr)!important}
+ #app #bdaVisibleViewport #demoLocation .location-toolbar{flex-wrap:wrap!important}
+ #previewStory{height:auto!important;min-height:58px!important;display:flex!important;flex-wrap:wrap!important;gap:4px!important;padding:8px 12px!important}
+ #previewStory .line{font-size:14px!important;white-space:normal!important;overflow:visible!important}
+ #previewBadge{font-size:9px!important;max-width:85%!important}
+ .overlay{top:102px!important;bottom:98px!important}
+ body[data-compact-scene="0"] .modal{width:100%!important;max-height:100%!important}
+ .intro-box{width:100%!important;max-width:100%!important;padding:20px!important}
+ .intro-box h1{font-size:26px!important}
+}

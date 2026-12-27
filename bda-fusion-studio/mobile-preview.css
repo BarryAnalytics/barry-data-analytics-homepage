@@ -1,0 +1,18 @@
+/* Smartphone-only layout; desktop presentation remains unchanged. */
+@media(max-width:650px){
+ #illustrated-overview{padding:12px}
+ #storyStage:has(>iframe:not([hidden])){aspect-ratio:auto!important;height:720px;height:clamp(600px,85svh,780px)}
+ #storyStage:has(>.story-card:not([hidden])){aspect-ratio:auto!important;min-height:320px;height:auto}
+ #storyStage .story-card{position:relative;padding:22px 18px;overflow:visible}
+ #storyStage .story-card h2{font-size:24px;line-height:1.25;margin:8px 0 16px}
+ #storyStage .story-card p{font-size:16px;line-height:1.65;margin:0}
+ .chapters{gap:10px}
+ .chapter{padding:14px 12px!important;min-height:112px}
+ .chapter-icon{position:static;display:block;margin-bottom:8px}
+ .chapter b{font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+ #structureView .bar>.actions{width:100%;display:grid;grid-template-columns:1fr 1fr}
+ #structureView .bar>.actions button{min-height:44px;font-size:15px;padding:10px}
+ #backCover{grid-column:1/-1}
+ #chapterReading{padding:16px}
+ #bda-analytics-settings{left:auto!important;right:10px!important;bottom:10px!important;transform:none!important}
+}
